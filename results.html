@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نتائج الموديل — مصنّف الأشياء الذكية</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="wrap">
+<header><div class="logo">٣</div><div><h1>نتائج الموديل</h1><p class="sub">قياس على مجموعة اختبار مشفتها الموديل أثناء التدريب</p></div></header>
+<div class="result" style="margin-top:16px">
+<div class="top"><div><div class="label">88.9%</div><div class="caption">دقة على 72 صورة اختبار</div></div>
+<div class="pct">64/72</div></div></div>
+<h2>لكل كلاس</h2>
+<table style="width:100%;border-collapse:collapse;font-size:13px">
+<tr><th>الكلاس</th><th>صور</th><th>Precision</th><th>Recall</th><th>F1</th></tr><tr><td>كوب</td><td>21</td><td>0.90</td><td>0.90</td><td>0.90</td></tr><tr><td>موبايل</td><td>25</td><td>1.00</td><td>0.76</td><td>0.86</td></tr><tr><td>كتاب</td><td>26</td><td>0.81</td><td>1.00</td><td>0.90</td></tr></table>
+<h2>مصفوفة الالتباس</h2><img src="cm.png" style="width:100%;max-width:420px;border-radius:10px">
+<h2>منحنيات التدريب</h2><img src="curves.png" style="width:100%;border-radius:10px">
+<h2>أمثلة فشل</h2><img src="failures.png" style="width:100%;border-radius:10px">
+<h2>تجارب قبل/بعد</h2>
+<table style="width:100%;border-collapse:collapse;font-size:13px">
+<tr><th>التجربة</th><th>صور التدريب</th><th>دقة الاختبار</th></tr>
+<tr><td>بيانات خام بدون تنقية</td><td>1061</td><td>88.9%</td></tr>
+<tr><td>بيانات منقّاة (النهائي)</td><td>325</td><td>88.9%</td></tr></table>
+<p class="note">العدد الكلي للصور: 466 (كوب 135، موبايل 162، كتاب 169). <a href="index.html">رجوع للتطبيق</a></p>
+</div></body></html>
